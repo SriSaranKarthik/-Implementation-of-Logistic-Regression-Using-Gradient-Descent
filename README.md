@@ -14,6 +14,12 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 4.Compute the gradients and update the weights and bias iteratively using gradient descent.
 5.Predict the final class labels using a threshold of 0.5, display the results, and plot the predicted probabilities.
 
+# Implementation of Logistic Regression Using Gradient Descent
+
+**Developed by:** K Srisaran Karthik
+
+**Register Number:** 212224230275
+
 ## Program:
 ```
 
